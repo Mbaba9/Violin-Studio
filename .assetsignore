@@ -1,0 +1,17 @@
+# Never publish repository metadata, deployment internals or secrets.
+**/.git
+**/.github
+**/.wrangler
+**/node_modules
+**/.DS_Store
+**/.env
+**/.env.*
+**/.dev.vars
+**/.dev.vars.*
+**/wrangler.toml
+**/wrangler.json
+**/wrangler.jsonc
+**/.npmrc
+**/*.pem
+**/*.key
+**/.assetsignore
