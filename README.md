@@ -18,3 +18,6 @@ Lokal: im Ordner `python -m http.server 8000` starten und http://localhost:8000 
 - Diagnose JSON ohne Audio, lokal im Arbeitsspeicher (kein festes Zeitlimit).
 
 Erste Testversion: echte Geigentöne, Browser und insbesondere iOS müssen praktisch getestet werden. Die App ist keine automatische Bewertung der Bogenhaltung, Fingerposition oder Geigentechnik.
+
+## 0.02 – Solo violin playback
+Original stereo arco vibrato WAV recordings from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE), upstream revision `440300901dfe9275fd84e0b7763af1f8443ae62e`, `Strings/Solo Violin/Arco Vib`. CC0 1.0 Universal. Recorded by Sam Gossner and Simon Dalzell; sample cutting Elan Hickler/Soundemote. Dolce and Concert select original p and f sample layers. Up to 15 roots per layer. Loaded from raw.githubusercontent.com as required, local Cache Storage when permitted. No private scores or audio sent. Reference tone is synthesized. Sustain looping for unusually long notes, pitch-corrected where analysis is reliable. No recorded legato transitions. First playback needs internet; offline availability depends on cache retention.
